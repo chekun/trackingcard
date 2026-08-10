@@ -1,0 +1,27 @@
+[
+    {
+        "Date": "2026-08-09 16:10",
+        "StatusDescription": "",
+        "Details": "Ready for customer collection at pitstop"
+    },
+    {
+        "Date": "2026-08-08 15:15",
+        "StatusDescription": "",
+        "Details": "Parcel received by Relay"
+    },
+    {
+        "Date": "2026-08-07 17:55",
+        "StatusDescription": "",
+        "Details": "Handover to local carrier"
+    },
+    {
+        "Date": "2026-08-07 04:10",
+        "StatusDescription": "",
+        "Details": "Clearance agency picked"
+    },
+    {
+        "Date": "2026-08-07 00:55",
+        "StatusDescription": "",
+        "Details": "Arrived at destination country"
+    }
+]
